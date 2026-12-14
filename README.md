@@ -187,7 +187,7 @@ sales-performance-analysis/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/sales-performance-analysis.git
+git clone https://github.com/sugamjoshi87-web/sales-performance-analysis.git
 ```
 
 ### 2. Install Python Dependencies
